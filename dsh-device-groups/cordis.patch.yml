@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-device-groups
+      name: '@local/dsh-device-groups'

@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-write-guard
+      name: '@local/dsh-write-guard'

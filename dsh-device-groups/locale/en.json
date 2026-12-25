@@ -1,0 +1,4 @@
+{
+  "title": "Devices",
+  "description": "Every workspace grouped by the device (IP) it lives on: remote workspaces of the same device collect into one collapsible group, and clicking a session opens it."
+}

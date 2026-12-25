@@ -1,0 +1,10 @@
+# Weekly fixed allowance source for dsh-cost-meter's custom balance.
+# The plugin only serves a read-only local JSON summary; it never writes the ledger.
+- insert:
+    - id: weekly-quota
+      name: dsh-weekly-quota
+      config:
+        amount: 120
+        currency: CNY
+        timeZone: Asia/Shanghai
+        weekStartsOn: 1

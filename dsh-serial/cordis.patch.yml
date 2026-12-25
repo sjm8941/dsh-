@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-serial
+      name: '@local/dsh-serial'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Floating notepad",
+    "description": "A draggable notepad floating on the DSH Web UI for tasks and reminder alarms. A Notepad button at the bottom-right (with a pending-count badge) and a Notepad entry at the sidebar foot beside Settings show or hide it; drag the title bar to move it and its position and open state are remembered. Each task can be checked off, have its text and reminder time edited, be deleted with a second-click confirmation, or be cleared in bulk once finished. When a reminder is due the panel opens itself and shows an alarm banner at the top with three beeps; if the browser already allows notifications, a system notification is also sent. Tasks are stored on this machine at ~/.dsh/data/dsh-notepad/notes.json and survive a DSH restart."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Weekly allowance",
+    "description": "Feeds the sidebar balance source with a fixed weekly allowance (120 CNY by default) minus this week's recorded spend; resets Monday at midnight."
+  }
+}

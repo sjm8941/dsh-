@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Serial port",
+    "description": "Adds a Serial port card to the start page: a PuTTY / SecureCRT-style serial and SSH terminal in the right sidebar. Serial mode lists the OS ports, lets you pick a port and baud rate, and sends keystrokes directly to the device with ANSI colors, cursor, scrollback (10,000 lines), copy/paste and width-aware reflow. SSH mode opens an interactive SSH shell with host, port, username, password or private key. Agent tools serial_* and ssh_* operate the same connections. One process owns a COM port: close it in another program before connecting here. Opening a serial port defaults to DTR and RTS low to avoid resetting boards."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Write guard",
+    "description": "Adds per-session Device writable and Source writable switches to the composer toolbar. Sessions that never used a switch run normally, including subagents. After a switch is toggled, that session (and its subagents) blocks writes to the connected serial device or to server source while reading stays available; shell and terminal tools need both switches on. State resets on DSH restart."
+  }
+}

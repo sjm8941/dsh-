@@ -1,0 +1,3 @@
+- insert:
+    - id: session-meter
+      name: '@local/dsh-session-meter'
